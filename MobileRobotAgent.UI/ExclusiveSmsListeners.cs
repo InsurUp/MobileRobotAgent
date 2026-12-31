@@ -20,7 +20,7 @@ public static class ExclusiveSmsListeners
         { "MgdburgerSg", 36 },
         { "QUICKSGORTA", 110 },
         { "RAY SIGORTA", 42 },
-        { "GULFSIGORTA", 94 },
+        { "GIG SIGORTA", 94 },
         { "UNICO", 17 },
         { "ANADOLUSIG", 7 },
         { ".AXA.", 95 },
